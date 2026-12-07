@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saharat-labs.github.io/sitemap.xml
+Sitemap: https://saharatyokthuan.github.io/Saharat-labs.github.io/sitemap.xml
