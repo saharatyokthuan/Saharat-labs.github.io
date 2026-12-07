@@ -6,9 +6,9 @@
 
 ## 🔗 ลิงก์
 
-- **เว็บที่เผยแพร่:** https://zetxero-ceo.github.io/Saharat-labs.github.io/
-- **บัญชี:** https://github.com/zetxero-ceo
-- **ชุมชน (Discussions):** https://github.com/zetxero-ceo/community/discussions
+- **เว็บที่เผยแพร่:** https://saharatyokthuan.github.io/Saharat-labs.github.io/
+- **บัญชี:** https://github.com/saharatyokthuan
+- **ชุมชน (Discussions):** https://github.com/saharatyokthuan/community/discussions
 
 ## 🧱 เทคโนโลยี
 
